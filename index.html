@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Los Andes - Noticias</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Instituto Tecnológico Los Andes</h1>
+    <p>Excelencia académica con valores <strong>rojo, blanco y azul</strong></p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#noticias">Noticias</a>
+    <a href="https://www.andes.edu.bo/historia" target="_blank">Historia</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+    <section id="noticias">
+        <h2>Últimas Noticias</h2>
+        
+        <article class="noticia-destacada">
+            <h3>Estudiantes ganan hackathon nacional</h3>
+            <p>El equipo <strong>CodeAndes</strong> obtuvo el primer lugar en <em>Innovatech 2025</em>. <a href="https://www.innovatech.bo/resultados" target="_blank">Ver resultados oficiales</a>.</p>
+            <figure>
+                <img src="img/hackathon.jpg" alt="Estudiantes con trofeo" width="100%">
+                <figcaption>Equipo CodeAndes celebrando el triunfo</figcaption>
+            </figure>
+            <ul>
+                <li>3 proyectos destacados</li>
+                <li>Premio: $2000 en equipamiento</li>
+                <li>Mención especial del Ministerio de Educación</li>
+            </ul>
+        </article>
+        <article>
+            <h3>Jornada de actualización docente</h3>
+            <p>Del 10 al 12 de junio se realizarán talleres de <strong>metodologías activas</strong> e <em>inteligencia artificial aplicada</em>. Inscripciones abiertas.</p>
+            <ol>
+                <li>Lunes: IA en el aula</li>
+                <li>Martes: Evaluación por competencias</li>
+                <li>Miércoles: Diseño de proyectos interdisciplinarios</li>
+            </ol>
+            <a href="inscripcion.html">Inscríbete aquí</a>
+        </article>
+    </section>
+
+    <section id="calendario">
+        <h2>Calendario de Exámenes - Abril 2025</h2>
+        <table>
+            <thead>
+                <tr><th>Fecha</th><th>Materia</th><th>Horario</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>15/04</td><td>Matemática</td><td>8:00 - 10:00</td></tr>
+                <tr><td>17/04</td><td>Programación Web</td><td>10:30 - 12:30</td></tr>
+                <tr><td>20/04</td><td>Bases de Datos</td><td>14:00 - 16:00</td></tr>
+            </tbody>
+        </table>
+    </section>
+    <aside>
+        <h3>Próximos Eventos</h3>
+        <ul>
+            <li>📅 Feria de Proyectos: 25/05</li>
+            <li>🎓 Graduación: 10/06</li>
+            <li>💻 Workshop de React: 18/06</li>
+        </ul>
+        <p><a href="https://calendar.google.com/eventos" target="_blank">Agrega al calendario ↗</a></p>
+    </aside>
+</main>
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <form action="#" method="post">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit">Enviar consulta</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Instituto Los Andes - Carrera de Desarrollo de Software</p>
+    <p>Dirección: Av. Libertador 1234, La Paz - Bolivia | <a href="mailto:info@andes.edu.bo">info@andes.edu.bo</a></p>
+    <p><a href="#">Política de privacidad</a> | <a href="acceso.html">Intranet</a></p>
+</footer>
+
+</body>
+</html>
